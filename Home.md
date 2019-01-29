@@ -1,0 +1,1 @@
+![Home](https://github.com/syamdanda/mySequelWeb/blob/master/screenshots/1.PNG)
